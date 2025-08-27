@@ -1,8 +1,8 @@
-# 🤝 Guia de Contribuição
+# Guia de Contribuição
 
 Obrigado por considerar contribuir com o projeto Bradesco App Redesign! Este documento fornece diretrizes para contribuições.
 
-## 📋 Como Contribuir
+## Como Contribuir
 
 ### 1. Fork do Projeto
 - Faça um fork do repositório
@@ -64,33 +64,33 @@ Depois, abra um Pull Request no GitHub com:
 - Screenshots se aplicável
 - Referência a issues relacionadas
 
-## 🎯 Tipos de Contribuição
+## Tipos de Contribuição
 
-### 🐛 Reportar Bugs
+### Reportar Bugs
 - Use o template de issue para bugs
 - Inclua passos para reproduzir
 - Adicione screenshots se possível
 - Especifique o ambiente (browser, OS)
 
-### ✨ Sugerir Funcionalidades
+### Sugerir Funcionalidades
 - Use o template de issue para features
 - Descreva o problema que resolve
 - Explique a solução proposta
 - Considere alternativas
 
-### 📝 Melhorar Documentação
+### Melhorar Documentação
 - Correções de typos
 - Clarificação de instruções
 - Adição de exemplos
 - Tradução de conteúdo
 
-### 🎨 Melhorias de Design
+### Melhorias de Design
 - Seguir o design system Bradesco
 - Manter consistência visual
 - Considerar acessibilidade
 - Testar em diferentes dispositivos
 
-## 📏 Padrões de Código
+## Padrões de Código
 
 ### JavaScript/React
 - Use ES6+ features

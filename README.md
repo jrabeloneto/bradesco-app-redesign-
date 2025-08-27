@@ -1,4 +1,4 @@
-# 🏦 Bradesco App Redesign
+# Bradesco App Redesign
 
 > Redesign completo do aplicativo mobile Bradesco com foco em UX/UI moderno e desenvolvimento frontend responsivo.
 
@@ -7,11 +7,11 @@
 [![Vite](https://img.shields.io/badge/Vite-5.0+-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-## 📱 Sobre o Projeto
+## Sobre o Projeto
 
 Este projeto representa um redesign completo do aplicativo mobile do Bradesco, desenvolvido como parte do meu portfólio de UX/UI Design e Frontend Development. O objetivo é modernizar a interface, melhorar a experiência do usuário e demonstrar competências técnicas em desenvolvimento frontend.
 
-### 🎯 Objetivos
+### Objetivos
 
 - **UX/UI Design:** Criar uma interface moderna, intuitiva e acessível
 - **Frontend Development:** Implementar o design em código funcional
@@ -19,39 +19,39 @@ Este projeto representa um redesign completo do aplicativo mobile do Bradesco, d
 - **Performance:** Garantir carregamento rápido e responsividade
 - **Acessibilidade:** Seguir padrões WCAG 2.1
 
-## ✨ Funcionalidades
+## Funcionalidades
 
-### 🔐 Autenticação
+### Autenticação
 - Login com CPF e senha
 - Validação de formulários
 - Estados de loading e erro
 - Máscara automática de CPF
 
-### 🏠 Dashboard
+### Dashboard
 - Visualização de saldo com toggle de privacidade
 - Ações rápidas (PIX, Transferências, Cartões)
 - Histórico de transações recentes
 - Cards de produtos bancários
 
-### 💸 Transferências
+### Transferências
 - Interface para PIX
 - Lista de contatos favoritos
 - Opções TED/DOC
 - Fluxo intuitivo de transferência
 
-### 📊 Extrato
+### Extrato
 - Filtros por período
 - Lista detalhada de movimentações
 - Formatação de valores em Real
 - Opções de exportação
 
-### 👤 Perfil
+### Perfil
 - Informações da conta
 - Configurações do usuário
 - Menu de ajuda e suporte
 - Logout seguro
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 ### Frontend
 - **React 18** - Biblioteca JavaScript para interfaces
@@ -71,7 +71,7 @@ Este projeto representa um redesign completo do aplicativo mobile do Bradesco, d
 - **Git** - Controle de versão
 - **npm** - Gerenciador de pacotes
 
-## 🚀 Como Executar
+## Como Executar
 
 ### Pré-requisitos
 - Node.js 18+ 
@@ -100,13 +100,13 @@ npm run dev
 http://localhost:5173
 ```
 
-### 🧪 Credenciais de Teste
+### Credenciais de Teste
 
 Para testar o aplicativo, use:
 - **CPF:** Qualquer CPF válido (ex: 123.456.789-01)
 - **Senha:** Qualquer senha (ex: 1234)
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 src/
@@ -128,7 +128,7 @@ src/
 └── main.jsx            # Ponto de entrada
 ```
 
-## 🎨 Design System
+## Design System
 
 ### Cores Principais
 - **Bradesco Red:** `#CC092F` - Cor principal da marca
@@ -142,7 +142,7 @@ src/
 - **bradesco-card** - Cards com sombra e bordas arredondadas
 - **bottom-navigation** - Navegação inferior fixa
 
-## 📱 Screenshots
+## Screenshots
 
 ### Tela de Login
 Interface moderna com gradiente Bradesco e validação em tempo real.
@@ -156,7 +156,7 @@ Fluxo simplificado para PIX e transferências tradicionais.
 ### Extrato
 Lista organizada de movimentações com filtros intuitivos.
 
-## 🔄 Processo de Desenvolvimento
+## Processo de Desenvolvimento
 
 ### 1. Research & Discovery
 - Análise competitiva (Nubank, Inter, Itaú)
@@ -182,7 +182,7 @@ Lista organizada de movimentações com filtros intuitivos.
 - Otimização de performance
 - Documentação final
 
-## 🎯 Próximas Funcionalidades
+## Próximas Funcionalidades
 
 - [ ] Implementação de PIX completo
 - [ ] Integração com APIs bancárias (simuladas)
@@ -193,7 +193,7 @@ Lista organizada de movimentações com filtros intuitivos.
 - [ ] Chat de atendimento
 - [ ] Configurações avançadas
 
-## 🤝 Contribuição
+## Contribuição
 
 Contribuições são bem-vindas! Para contribuir:
 
@@ -203,11 +203,11 @@ Contribuições são bem-vindas! Para contribuir:
 4. Push para a branch (`git push origin feature/AmazingFeature`)
 5. Abra um Pull Request
 
-## 📄 Licença
+## Licença
 
 Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
-## 👨‍💻 Autor
+## Autor
 
 **João da Cunha Rabelo Neto**
 - Desenvolvedor Frontend Junior
@@ -216,7 +216,7 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 - LinkedIn: [João Rabelo](https://www.linkedin.com/in/jo%C3%A3o-rabelo-44a184330)
 - Email: jrabeloneto2@gmail.com
 
-## 🙏 Agradecimentos
+## Agradecimentos
 
 - **Bradesco** - Pela inspiração do design original
 - **React Team** - Pela excelente biblioteca
@@ -227,6 +227,6 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 <div align="center">
   <p>Desenvolvido com ❤️ por João Rabelo</p>
-  <p>🎯 Focado em criar experiências digitais excepcionais</p>
+  <p>Focado em criar experiências digitais excepcionais</p>
 </div>
 
